@@ -1,0 +1,122 @@
+.container-green {
+  border: 6px solid green;
+  background-color: #c7f0c7;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 20px;
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 25px;
+}
+
+/* ================= TOP ================= */
+
+.container-blue-top {
+  border: 6px solid blue;
+  background-color: #b3e0ff;
+  padding: 5px;
+}
+
+.container-light-blue-top {
+  background-color: #b3e0ff;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 10px;
+  align-items: center;
+}
+
+.box-peach {
+  background-color: #ffd8b3;
+  border: 6px solid #f78072;
+  height: 100px;
+}
+
+/* RED BOXES CONTAINER */
+.box-red-small-container {
+  background-color: #ffd8b3;
+  border: 6px solid #f78072;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* wide equal columns */
+  height: 90px;
+  padding: 5px;
+  gap: 10px;
+  min-width: 250px; /* ensures box wide enough for text */
+}
+
+.box.box-red-small {
+  display: grid;
+  place-items: center;
+}
+
+.box-red-small {
+  height: 80px;
+  background-color: #fac0cb;
+  border: 6px solid #f40005;
+  display: grid;
+  place-items: center;
+
+  /* BIG, RESPONSIVE NAMES */
+  font-size: clamp(26px, 6vw, 40px);
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* ================= MIDDLE ================= */
+
+.container-red-large-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 10px;
+}
+
+.box-red-large {
+  background-color: #ffb3b3;
+  border: 6px solid #a52b2a;
+}
+
+.container-red-right-side {
+  display: grid;
+  grid-template-rows: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.box-red-medium {
+  background-color: #ffb3b3;
+  border: 6px solid #a52b2a;
+}
+
+/* ================= BOTTOM ================= */
+
+.container-blue-bottom {
+  border: 6px solid blue;
+  background-color: #b3c6ff;
+  padding: 5px;
+}
+
+.container-light-blue-bottom {
+  background-color: #b3c6ff;
+  padding: 5px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  align-items: center;
+}
+
+.box-light-purple {
+  background-color: #e6e6ff;
+  border: 6px solid #6a5acd;
+  height: 80px;
+}
+
+.box-peach-small {
+  background-color: #ffd8b3;
+  border: 6px solid #f78072;
+  height: 80px;
+}
+
+.box.box-peach-small {
+  display: grid;
+  place-items: center;
+}
